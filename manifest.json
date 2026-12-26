@@ -1,7 +1,7 @@
 {
   "name": "NAATAL OS",
   "short_name": "NAATAL OS",
-  "description": "Espace personnel chiffre",
+  "description": "Centre de controle personnel chiffre",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#070b14",
